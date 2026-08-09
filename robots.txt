@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kasunala.github.io/sitemap.xml
+Sitemap: https://screenchi.com/sitemap.xml
